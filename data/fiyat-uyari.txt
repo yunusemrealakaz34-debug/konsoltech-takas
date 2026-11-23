@@ -1,17 +1,19 @@
 KonsolTech — Fiyat Karşılaştırması
-2026-11-16T18:08:25+03:00
+2026-11-23T20:37:16+03:00
 İlan fiyatlarıdır; rakip stok/kondisyon garanti değildir. Fiyatlar otomatik değiştirilmez.
-{"catalog_total": 894, "matched": 870, "missing_candidates": 102, "missing_by_platform": {"ps4": 12, "ps5": 26, "switch1": 33, "switch2": 31}, "sale_price_differences": 268, "trade_price_differences": 200, "at_or_above_own_sale": 0, "at_or_above_competitor_sale": 0}
+{"catalog_total": 894, "matched": 870, "missing_candidates": 104, "missing_by_platform": {"ps4": 14, "ps5": 26, "switch1": 33, "switch2": 31}, "sale_price_differences": 267, "trade_price_differences": 220, "at_or_above_own_sale": 0, "at_or_above_competitor_sale": 0}
 
 ps4 | Batman Arkham Knight | Biz alış/satış: 300/499 | Rakip: 300/599 |
 ps4 | Battlefield 2042 | Biz alış/satış: 550/999.0 | Rakip: 600/999 |
 ps4 | Battlefield 5 | Biz alış/satış: 600/999 | Rakip: 700/1299 |
 ps4 | Battlefield Hardline | Biz alış/satış: 350/699.0 | Rakip: 400/699 |
 ps4 | Ben 10 | Biz alış/satış: 600/999 | Rakip: 1000/1599 |
+ps4 | Burnout Paradise | Biz alış/satış: 400/799 | Rakip: 600/799 |
 ps4 | Call Of Duty Black Ops 5 Cold War | Biz alış/satış: 1000/1899.0 | Rakip: 1000/1599 |
-ps4 | Call Of Duty Black Ops 6 | Biz alış/satış: 1700/2399 | Rakip: 1700/2499 |
-ps4 | Call Of Duty Black Ops 7 | Biz alış/satış: 2200/2899 | Rakip: 2200/2999 |
-ps4 | Call Of Duty Vanguard | Biz alış/satış: 1000/1799 | Rakip: 1000/1499 |
+ps4 | Call Of Duty Black Ops 6 | Biz alış/satış: 1700/2399 | Rakip: 1300/2499 | alış > rakip alış
+ps4 | Call Of Duty Black Ops 7 | Biz alış/satış: 2200/2899 | Rakip: 1500/2999 | alış > rakip alış
+ps4 | Call of Duty Modern Warfare | Biz alış/satış: 700/1199 | Rakip: 800/1199 |
+ps4 | Call Of Duty Vanguard | Biz alış/satış: 1000/1799 | Rakip: 900/1499 | alış > rakip alış
 ps4 | Call Of Duty WW II | Biz alış/satış: 600/1499.0 | Rakip: 600/999 |
 ps4 | Captain Tsubasa | Biz alış/satış: 600/699.0 | Rakip: 600/999 |
 ps4 | Crash Bandicoot | Biz alış/satış: 500/1199 | Rakip: 500/999 |
@@ -29,6 +31,8 @@ ps4 | DeadPool | Biz alış/satış: 1000/1499 | Rakip: 1500/2299 |
 ps4 | Devil May Cry 5 | Biz alış/satış: 800/1399.0 | Rakip: 900/1399 |
 ps4 | Devil May Cry DMC | Biz alış/satış: 600/999 | Rakip: 800/1199 |
 ps4 | Devil May Cry HD Collection | Biz alış/satış: 800/1299 | Rakip: 1000/1499 |
+ps4 | Diablo 3 Eternal Collection | Biz alış/satış: 500/699 | Rakip: 600/699 |
+ps4 | Diablo 3 Reaper of Souls | Biz alış/satış: 350/599.0 | Rakip: 400/599 |
 ps4 | Dishonored 2 | Biz alış/satış: 200/499.0 | Rakip: 250/499 |
 ps4 | Dishonored Definitive Edition | Biz alış/satış: 250/449 | Rakip: 250/499 |
 ps4 | F1 2015 | Biz alış/satış: 150/399 | Rakip: 500/899 |
@@ -46,10 +50,10 @@ ps4 | Fifa 15 Türkçe | Biz alış/satış: 150/499.0 | Rakip: 200/499 |
 ps4 | Fifa 16 Türkçe | Biz alış/satış: 150/399.0 | Rakip: 200/399 |
 ps4 | Fifa 17 Türkçe | Biz alış/satış: 200/349 | Rakip: 300/499 |
 ps4 | Fifa 18 Türkçe | Biz alış/satış: 200/499.0 | Rakip: 300/499 |
-ps4 | Ghost Of Tsushima Director's Cut Türkçe | Biz alış/satış: 1000/1799.0 | Rakip: 1000/1699 |
+ps4 | Ghost Of Tsushima Director's Cut Türkçe | Biz alış/satış: 1000/1799 | Rakip: 1000/1699 |
 ps4 | Ghost Of Tsushima Türkçe | Biz alış/satış: 700/1399 | Rakip: 700/1299 |
+ps4 | Ghost Recon Wildlands | Biz alış/satış: 400/699.0 | Rakip: 500/699 |
 ps4 | Gran Turismo 7 Türkçe | Biz alış/satış: 700/1199 | Rakip: 1000/1599 |
-ps4 | Gran Turismo Sport VR Türkçe | Biz alış/satış: 500/799 | Rakip: None/999 |
 ps4 | GTA The Trilogy | Biz alış/satış: 800/1299 | Rakip: 1000/1699 |
 ps4 | Hitman 3 | Biz alış/satış: 780/1299 | Rakip: 1300/1299 |
 ps4 | Horizon Forbidden West Türkçe | Biz alış/satış: 800/1299 | Rakip: 800/1399 |
@@ -57,6 +61,7 @@ ps4 | Horizon Zero Dawn | Biz alış/satış: 150/299 | Rakip: 200/399 |
 ps4 | Horizon Zero Dawn Complete Edition | Biz alış/satış: 200/399 | Rakip: 300/499 |
 ps4 | Just Cause 3 | Biz alış/satış: 300/499 | Rakip: 500/599 |
 ps4 | Kingdom Hearts All İn One Package | Biz alış/satış: 1600/2199 | Rakip: 1800/2499 |
+ps4 | Knack 2 | Biz alış/satış: 800/1299 | Rakip: 1100/1299 |
 ps4 | LEGO DC Super Villains | Biz alış/satış: 350/599 | Rakip: 400/699 |
 ps4 | LEGO İncredibles | Biz alış/satış: 350/599 | Rakip: 400/799 |
 ps4 | LEGO Jurassic World | Biz alış/satış: 500/799 | Rakip: 500/899 |
@@ -79,6 +84,7 @@ ps4 | Mirror's Edge | Biz alış/satış: 400/699 | Rakip: 500/899 |
 ps4 | NBA 2K25 | Biz alış/satış: 700/1299 | Rakip: 700/1199 |
 ps4 | NBA 2K26 | Biz alış/satış: 1200/2199 | Rakip: 1200/1999 |
 ps4 | Need For Speed 2015 | Biz alış/satış: 450/699 | Rakip: 500/799 |
+ps4 | Need For Speed Hot Pursuit | Biz alış/satış: 800/1299 | Rakip: 700/1299 | alış > rakip alış
 ps4 | Need For Speed Payback | Biz alış/satış: 550/999.0 | Rakip: 600/999 |
 ps4 | Nier Automata | Biz alış/satış: 800/1299 | Rakip: 900/1499 |
 ps4 | Nier Automata Game Of The Year Edition | Biz alış/satış: 1000/1499 | Rakip: 1100/1699 |
@@ -89,14 +95,20 @@ ps4 | No Man's Sky | Biz alış/satış: 350/899.0 | Rakip: 500/899 |
 ps4 | One Piece Burning Blood | Biz alış/satış: 400/699 | Rakip: 600/999 |
 ps4 | One Piece Pirate Warriors 3 | Biz alış/satış: 450/799 | Rakip: 1000/1299 |
 ps4 | Pes 2015 Türkçe | Biz alış/satış: 250/499 | Rakip: 300/499 |
-ps4 | Pes 2016 Türkçe | Biz alış/satış: 400/699 | Rakip: 400/799 |
+ps4 | Pes 2016 Türkçe | Biz alış/satış: 400/699 | Rakip: 600/799 |
 ps4 | Pes 2018 Türkçe | Biz alış/satış: 1000/1499 | Rakip: 1000/1799 |
 ps4 | Pes 2019 Türkçe | Biz alış/satış: 1000/1799.0 | Rakip: 1100/1799 |
 ps4 | Pes 2020 Türkçe | Biz alış/satış: 1100/1999.0 | Rakip: 1100/1799 |
 ps4 | Predator Hunting Grounds | Biz alış/satış: 250/499 | Rakip: 500/899 |
+ps4 | Resident Evil 2 | Biz alış/satış: 700/1199.0 | Rakip: 600/1199 | alış > rakip alış
+ps4 | Resident Evil 3 | Biz alış/satış: 800/1299 | Rakip: 600/1299 | alış > rakip alış
+ps4 | Resident Evil 4 Yeni Gold Edition | Biz alış/satış: 900/1499 | Rakip: 1000/1499 |
+ps4 | Resident Evil 7 VR Gold Edition | Biz alış/satış: 900/1399 | Rakip: 1000/1399 |
 ps4 | Resident Evil Origins Collection | Biz alış/satış: 600/999 | Rakip: 1000/1699 |
 ps4 | Resident Evil Revelatıons 1 | Biz alış/satış: 1000/1499 | Rakip: 1100/1699 |
 ps4 | Resident Evil Revelatıons 2 | Biz alış/satış: 1000/1499 | Rakip: 1100/1699 |
+ps4 | Resident Evil Village | Biz alış/satış: 900/1399.0 | Rakip: 700/1399 | alış > rakip alış
+ps4 | Sackboy A Big Adventure | Biz alış/satış: 800/1299 | Rakip: 900/1299 |
 ps4 | Sniper Elite 3 | Biz alış/satış: 500/899 | Rakip: 700/1199 |
 ps4 | Sniper Elite 5 | Biz alış/satış: 800/1199 | Rakip: 800/1299 |
 ps4 | Sniper Elite Resistance | Biz alış/satış: 1300/1799 | Rakip: 1400/1999 |
@@ -106,13 +118,16 @@ ps4 | Sniper Ghost Warrior Contracts 2 | Biz alış/satış: 500/899 | Rakip: 90
 ps4 | Sonic Forces | Biz alış/satış: 700/1199 | Rakip: 800/1399 |
 ps4 | The Crew MOTORFEST | Biz alış/satış: 800/1399 | Rakip: 900/1499 |
 ps4 | The Last Of Us 2 Türkçe | Biz alış/satış: 800/1399.0 | Rakip: 900/1399 |
+ps4 | Titanfall 2 | Biz alış/satış: 200/499 | Rakip: 300/499 |
 ps4 | Tomb Raider Definitive Edition | Biz alış/satış: 400/699 | Rakip: 600/999 |
 ps4 | Tomb Raider Rise of | Biz alış/satış: 500/899 | Rakip: 700/1199 |
 ps4 | Tomb Raider Shadow Of The | Biz alış/satış: 500/899 | Rakip: 700/1199 |
+ps4 | UFC 2 | Biz alış/satış: 500/899.0 | Rakip: 600/899 |
 ps4 | UFC 3 | Biz alış/satış: 600/999 | Rakip: 900/1399 |
 ps4 | UFC 4 | Biz alış/satış: 1000/1399 | Rakip: 1200/1699 |
 ps4 | Uncharted 4 Türkçe Dublaj | Biz alış/satış: 500/999.0 | Rakip: 600/999 |
 ps4 | Uncharted Collection Türkçe Dublaj | Biz alış/satış: 600/1199.0 | Rakip: 700/1199 |
+ps4 | Watch Dogs Legion | Biz alış/satış: 350/699 | Rakip: 500/699 |
 ps5 | Call Of Duty Black Ops 5 Cold War | Biz alış/satış: 1000/1499 | Rakip: 1200/1999 |
 ps5 | Call Of Duty Black Ops 7 | Biz alış/satış: 1600/2499 | Rakip: 1600/2199 |
 ps5 | Call of Duty Modern Warfare 2 | Biz alış/satış: 1100/1999.0 | Rakip: 1300/1999 |

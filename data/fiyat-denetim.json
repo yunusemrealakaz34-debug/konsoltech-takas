@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-11-16T18:08:25+03:00",
+  "checkedAt": "2026-11-23T20:37:16+03:00",
   "complete": true,
   "failures": {},
   "summary": {
     "catalog_total": 894,
     "matched": 870,
-    "missing_candidates": 102,
+    "missing_candidates": 104,
     "missing_by_platform": {
-      "ps4": 12,
+      "ps4": 14,
       "ps5": 26,
       "switch1": 33,
       "switch2": 31
     },
-    "sale_price_differences": 268,
-    "trade_price_differences": 200,
+    "sale_price_differences": 267,
+    "trade_price_differences": 220,
     "at_or_above_own_sale": 0,
     "at_or_above_competitor_sale": 0
   },
@@ -598,9 +598,9 @@
       "effective_sell": 799,
       "stocked_used": false,
       "competitor_sell": 799,
-      "competitor_buy": 400,
+      "competitor_buy": 600,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -200,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -688,11 +688,13 @@
       "effective_sell": 2399,
       "stocked_used": false,
       "competitor_sell": 2499,
-      "competitor_buy": 1700,
+      "competitor_buy": 1300,
       "sell_difference": -100,
-      "buy_difference": 0,
+      "buy_difference": 400,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-call-of-duty-black-ops-7",
@@ -703,11 +705,13 @@
       "effective_sell": 2899,
       "stocked_used": false,
       "competitor_sell": 2999,
-      "competitor_buy": 2200,
+      "competitor_buy": 1500,
       "sell_difference": -100,
-      "buy_difference": 0,
+      "buy_difference": 700,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-call-of-duty-ghosts",
@@ -748,9 +752,9 @@
       "effective_sell": 1199,
       "stocked_used": false,
       "competitor_sell": 1199,
-      "competitor_buy": 700,
+      "competitor_buy": 800,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -808,11 +812,13 @@
       "effective_sell": 1799,
       "stocked_used": false,
       "competitor_sell": 1499,
-      "competitor_buy": 1000,
+      "competitor_buy": 900,
       "sell_difference": 300,
-      "buy_difference": 0,
+      "buy_difference": 100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-call-of-duty-ww-ii",
@@ -1318,9 +1324,9 @@
       "effective_sell": 699,
       "stocked_used": false,
       "competitor_sell": 699,
-      "competitor_buy": 500,
+      "competitor_buy": 600,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -1333,9 +1339,9 @@
       "effective_sell": 599.0,
       "stocked_used": true,
       "competitor_sell": 599,
-      "competitor_buy": 350,
+      "competitor_buy": 400,
       "sell_difference": 0.0,
-      "buy_difference": 0,
+      "buy_difference": -50,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -2335,11 +2341,11 @@
       "name": "Ghost Of Tsushima Director's Cut Türkçe",
       "our_buy": 1000,
       "catalog_sell": 1799,
-      "effective_sell": 1799.0,
-      "stocked_used": true,
+      "effective_sell": 1799,
+      "stocked_used": false,
       "competitor_sell": 1699,
       "competitor_buy": 1000,
-      "sell_difference": 100.0,
+      "sell_difference": 100,
       "buy_difference": 0,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
@@ -2383,9 +2389,9 @@
       "effective_sell": 699.0,
       "stocked_used": true,
       "competitor_sell": 699,
-      "competitor_buy": 400,
+      "competitor_buy": 500,
       "sell_difference": 0.0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -2455,11 +2461,11 @@
       "name": "Gran Turismo Sport VR Türkçe",
       "our_buy": 500,
       "catalog_sell": 799,
-      "effective_sell": 799,
-      "stocked_used": false,
+      "effective_sell": 999.0,
+      "stocked_used": true,
       "competitor_sell": 999,
       "competitor_buy": null,
-      "sell_difference": -200,
+      "sell_difference": 0.0,
       "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
@@ -3028,9 +3034,9 @@
       "effective_sell": 1299,
       "stocked_used": false,
       "competitor_sell": 1299,
-      "competitor_buy": 800,
+      "competitor_buy": 1100,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -300,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4153,9 +4159,9 @@
       "effective_sell": 199,
       "stocked_used": false,
       "competitor_sell": 199,
-      "competitor_buy": 100,
+      "competitor_buy": null,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4168,9 +4174,9 @@
       "effective_sell": 299,
       "stocked_used": false,
       "competitor_sell": 299,
-      "competitor_buy": 150,
+      "competitor_buy": null,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4183,9 +4189,9 @@
       "effective_sell": 349,
       "stocked_used": false,
       "competitor_sell": 349,
-      "competitor_buy": 200,
+      "competitor_buy": null,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4198,9 +4204,9 @@
       "effective_sell": 399,
       "stocked_used": false,
       "competitor_sell": 399,
-      "competitor_buy": 250,
+      "competitor_buy": null,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4213,9 +4219,9 @@
       "effective_sell": 499,
       "stocked_used": false,
       "competitor_sell": 499,
-      "competitor_buy": 300,
+      "competitor_buy": null,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4258,11 +4264,13 @@
       "effective_sell": 1299,
       "stocked_used": false,
       "competitor_sell": 1299,
-      "competitor_buy": 800,
+      "competitor_buy": 700,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": 100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-need-for-speed-payback",
@@ -4573,9 +4581,9 @@
       "effective_sell": 699,
       "stocked_used": false,
       "competitor_sell": 799,
-      "competitor_buy": 400,
+      "competitor_buy": 600,
       "sell_difference": -100,
-      "buy_difference": 0,
+      "buy_difference": -200,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -4918,11 +4926,13 @@
       "effective_sell": 1199.0,
       "stocked_used": true,
       "competitor_sell": 1199,
-      "competitor_buy": 700,
+      "competitor_buy": 600,
       "sell_difference": 0.0,
-      "buy_difference": 0,
+      "buy_difference": 100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-resident-evil-3",
@@ -4933,11 +4943,13 @@
       "effective_sell": 1299,
       "stocked_used": false,
       "competitor_sell": 1299,
-      "competitor_buy": 800,
+      "competitor_buy": 600,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": 200,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-resident-evil-4-eski",
@@ -4978,9 +4990,9 @@
       "effective_sell": 1499,
       "stocked_used": false,
       "competitor_sell": 1499,
-      "competitor_buy": 900,
+      "competitor_buy": 1000,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -5038,9 +5050,9 @@
       "effective_sell": 1399,
       "stocked_used": false,
       "competitor_sell": 1399,
-      "competitor_buy": 900,
+      "competitor_buy": 1000,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -5098,11 +5110,13 @@
       "effective_sell": 1399.0,
       "stocked_used": true,
       "competitor_sell": 1399,
-      "competitor_buy": 900,
+      "competitor_buy": 700,
       "sell_difference": 0.0,
-      "buy_difference": 0,
+      "buy_difference": 200,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
-      "flags": []
+      "flags": [
+        "alış > rakip alış"
+      ]
     },
     {
       "id": "ps4-resident-evil-village-gold-edition",
@@ -5218,9 +5232,9 @@
       "effective_sell": 1299,
       "stocked_used": false,
       "competitor_sell": 1299,
-      "competitor_buy": 800,
+      "competitor_buy": 900,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -5623,9 +5637,9 @@
       "effective_sell": 399.0,
       "stocked_used": true,
       "competitor_sell": 399,
-      "competitor_buy": 200,
+      "competitor_buy": null,
       "sell_difference": 0.0,
-      "buy_difference": 0,
+      "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -6103,9 +6117,9 @@
       "effective_sell": 499,
       "stocked_used": false,
       "competitor_sell": 499,
-      "competitor_buy": 200,
+      "competitor_buy": 300,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -6238,9 +6252,9 @@
       "effective_sell": 899.0,
       "stocked_used": true,
       "competitor_sell": 899,
-      "competitor_buy": 500,
+      "competitor_buy": 600,
       "sell_difference": 0.0,
-      "buy_difference": 0,
+      "buy_difference": -100,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -6325,11 +6339,11 @@
       "name": "Until Dawn Türkçe",
       "our_buy": 600,
       "catalog_sell": 999,
-      "effective_sell": 999.0,
-      "stocked_used": true,
+      "effective_sell": 999,
+      "stocked_used": false,
       "competitor_sell": 999,
       "competitor_buy": null,
-      "sell_difference": 0.0,
+      "sell_difference": 0,
       "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
@@ -6433,9 +6447,9 @@
       "effective_sell": 699,
       "stocked_used": false,
       "competitor_sell": 699,
-      "competitor_buy": 350,
+      "competitor_buy": 500,
       "sell_difference": 0,
-      "buy_difference": 0,
+      "buy_difference": -150,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
       "flags": []
     },
@@ -6913,7 +6927,7 @@
       "effective_sell": null,
       "stocked_used": false,
       "competitor_sell": 3499,
-      "competitor_buy": 2800,
+      "competitor_buy": 2400,
       "sell_difference": null,
       "buy_difference": null,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama",
@@ -13094,6 +13108,13 @@
     },
     {
       "platform": "ps4",
+      "name": "Diablo 4",
+      "competitor_sell": null,
+      "competitor_buy": 1000,
+      "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama"
+    },
+    {
+      "platform": "ps4",
       "name": "Gran Turismo Sport",
       "competitor_sell": null,
       "competitor_buy": 600,
@@ -13132,6 +13153,13 @@
       "name": "One Piece World Seeker",
       "competitor_sell": 1499,
       "competitor_buy": 900,
+      "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama"
+    },
+    {
+      "platform": "ps4",
+      "name": "Star Wars Battlefront 1",
+      "competitor_sell": null,
+      "competitor_buy": 200,
       "source": "https://www.psoyunmerkezi.com/ps4-oyun-takas-hesaplama"
     },
     {
