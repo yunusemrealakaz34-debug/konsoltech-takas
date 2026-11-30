@@ -1,18 +1,20 @@
 Katalogda eşleşmeyen aday oyunlar
-2026-11-23T20:37:16+03:00
+2026-11-30T21:39:05+03:00
 Yazım, sürüm, fiziksel çıkış ve fiyat onayından sonra eklenir.
 
 ps4 | Ace Combat 7 | Rakip alış/satış: 600/None
+ps4 | Ben 10 Power Trip | Rakip alış/satış: 600/999
 ps4 | Bloodborne GOTY TÜRKÇE | Rakip alış/satış: 700/None
 ps4 | Crash Team Rumble Deluxe | Rakip alış/satış: 900/1499
-ps4 | Diablo 4 | Rakip alış/satış: 1000/None
+ps4 | Diablo 4 | Rakip alış/satış: 1000/1599
 ps4 | Gran Turismo Sport | Rakip alış/satış: 600/None
 ps4 | Journey Collector's Edition | Rakip alış/satış: 500/None
 ps4 | Naruto Shippuden Ultimate Ninja Strom | Rakip alış/satış: 450/None
 ps4 | Nioh | Rakip alış/satış: 400/None
 ps4 | One Piece Odyssey | Rakip alış/satış: 800/1399
 ps4 | One Piece World Seeker | Rakip alış/satış: 900/1499
-ps4 | Star Wars Battlefront 1 | Rakip alış/satış: 200/None
+ps4 | PAW Patrol On a Roll | Rakip alış/satış: 700/1199
+ps4 | Star Wars Battlefront 1 | Rakip alış/satış: 200/399
 ps4 | The Witcher 3 Wild Hunt | Rakip alış/satış: 500/None
 ps4 | Until Dawn | Rakip alış/satış: 600/None
 ps4 | One Piece Pirate Warriors 4 | Rakip alış/satış: None/1699
